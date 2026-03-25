@@ -4,7 +4,7 @@ module.exports = [
     "word_id": "where_001",
     "word_text": "where",
     "translation": "在哪里",
-    "image_url": "/assets/images/where.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/where.png",
     "ui_blocks": [
       "wh",
       "ere"
@@ -12,20 +12,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/w/",
-        "sound_url": "w_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/w_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/eə/",
-        "sound_url": "eə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eə_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "where_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/where_full.mp3",
     "sort_order": 1
   },
   {
@@ -33,7 +33,7 @@ module.exports = [
     "word_id": "from_002",
     "word_text": "from",
     "translation": "来自",
-    "image_url": "/assets/images/from.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/from.png",
     "ui_blocks": [
       "f",
       "r",
@@ -43,34 +43,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/r/",
-        "sound_url": "r_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/r_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/ɒ/",
-        "sound_url": "ɒ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɒ_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "from_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/from_full.mp3",
     "sort_order": 2
   },
   {
@@ -78,7 +78,7 @@ module.exports = [
     "word_id": "about_003",
     "word_text": "about",
     "translation": "关于",
-    "image_url": "/assets/images/about.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/about.png",
     "ui_blocks": [
       "a",
       "b",
@@ -88,34 +88,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/aʊ/",
-        "sound_url": "aʊ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/aʊ_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "about_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/about_full.mp3",
     "sort_order": 3
   },
   {
@@ -123,7 +123,7 @@ module.exports = [
     "word_id": "today_004",
     "word_text": "today",
     "translation": "今天",
-    "image_url": "/assets/images/today.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/today.png",
     "ui_blocks": [
       "t",
       "o",
@@ -133,34 +133,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/d/",
-        "sound_url": "d_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/d_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "today_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/today_full.mp3",
     "sort_order": 4
   },
   {
@@ -168,7 +168,7 @@ module.exports = [
     "word_id": "teacher_005",
     "word_text": "teacher",
     "translation": "教师",
-    "image_url": "/assets/images/teacher.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/teacher.png",
     "ui_blocks": [
       "t",
       "ea",
@@ -178,34 +178,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/tʃ/",
-        "sound_url": "tʃ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/tʃ_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "teacher_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/teacher_full.mp3",
     "sort_order": 5
   },
   {
@@ -213,7 +213,7 @@ module.exports = [
     "word_id": "student_006",
     "word_text": "student",
     "translation": "学生",
-    "image_url": "/assets/images/student.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/student.png",
     "ui_blocks": [
       "s",
       "t",
@@ -226,55 +226,55 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/uː/",
-        "sound_url": "uː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/uː_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/d/",
-        "sound_url": "d_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/d_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           5
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           6
         ]
       }
     ],
-    "full_word_audio": "student_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/student_full.mp3",
     "sort_order": 6
   },
   {
@@ -282,7 +282,7 @@ module.exports = [
     "word_id": "after_007",
     "word_text": "after",
     "translation": "在...以后",
-    "image_url": "/assets/images/after.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/after.png",
     "ui_blocks": [
       "a",
       "f",
@@ -292,34 +292,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/æ/",
-        "sound_url": "æ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/æ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "after_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/after_full.mp3",
     "sort_order": 7
   },
   {
@@ -327,7 +327,7 @@ module.exports = [
     "word_id": "who_008",
     "word_text": "who",
     "translation": "谁",
-    "image_url": "/assets/images/who.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/who.png",
     "ui_blocks": [
       "wh",
       "o"
@@ -335,20 +335,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/h/",
-        "sound_url": "h_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/h_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/uː/",
-        "sound_url": "uː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/uː_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "who_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/who_full.mp3",
     "sort_order": 8
   },
   {
@@ -356,7 +356,7 @@ module.exports = [
     "word_id": "girl_009",
     "word_text": "girl",
     "translation": "女孩",
-    "image_url": "/assets/images/girl.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/girl.png",
     "ui_blocks": [
       "g",
       "ir",
@@ -365,27 +365,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/g/",
-        "sound_url": "g_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/g_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɜː/",
-        "sound_url": "ɜː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɜː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "girl_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/girl_full.mp3",
     "sort_order": 9
   },
   {
@@ -393,7 +393,7 @@ module.exports = [
     "word_id": "neighbour_010",
     "word_text": "neighbour",
     "translation": "邻居",
-    "image_url": "/assets/images/neighbour.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/neighbour.png",
     "ui_blocks": [
       "n",
       "eigh",
@@ -404,41 +404,41 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/r/",
-        "sound_url": "r_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/r_isolation.mp3",
         "block_indices": [
           4
         ]
       }
     ],
-    "full_word_audio": "neighbour_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/neighbour_full.mp3",
     "sort_order": 10
   },
   {
@@ -446,7 +446,7 @@ module.exports = [
     "word_id": "boy_011",
     "word_text": "boy",
     "translation": "男孩",
-    "image_url": "/assets/images/boy.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/boy.png",
     "ui_blocks": [
       "b",
       "oy"
@@ -454,20 +454,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɔɪ/",
-        "sound_url": "ɔɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɔɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "boy_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/boy_full.mp3",
     "sort_order": 11
   },
   {
@@ -475,7 +475,7 @@ module.exports = [
     "word_id": "woman_012",
     "word_text": "woman",
     "translation": "成年女子",
-    "image_url": "/assets/images/woman.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/woman.png",
     "ui_blocks": [
       "w",
       "o",
@@ -486,41 +486,41 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/w/",
-        "sound_url": "w_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/w_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ʊ/",
-        "sound_url": "ʊ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʊ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           4
         ]
       }
     ],
-    "full_word_audio": "woman_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/woman_full.mp3",
     "sort_order": 12
   },
   {
@@ -528,7 +528,7 @@ module.exports = [
     "word_id": "man_013",
     "word_text": "man",
     "translation": "成年男子",
-    "image_url": "/assets/images/man.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/man.png",
     "ui_blocks": [
       "m",
       "a",
@@ -537,35 +537,35 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/æ/",
-        "sound_url": "æ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/æ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "man_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/man_full.mp3",
     "sort_order": 13
   },
   {
     "rule_hall": "Unit 1",
     "word_id": "Mr_014",
-    "word_text": "Mr",
+    "word_text": "mr",
     "translation": "先生",
-    "image_url": "/assets/images/Mr.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/mr.png",
     "ui_blocks": [
       "M",
       "r"
@@ -573,20 +573,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "Mr_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/Mr_full.mp3",
     "sort_order": 14
   },
   {
@@ -594,7 +594,7 @@ module.exports = [
     "word_id": "classmate_015",
     "word_text": "classmate",
     "translation": "同学",
-    "image_url": "/assets/images/classmate.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/classmate.png",
     "ui_blocks": [
       "c",
       "l",
@@ -608,42 +608,42 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/ɑː/",
-        "sound_url": "ɑː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɑː_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           5,
           7
@@ -651,13 +651,13 @@ module.exports = [
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           6
         ]
       }
     ],
-    "full_word_audio": "classmate_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/classmate_full.mp3",
     "sort_order": 15
   },
   {
@@ -665,7 +665,7 @@ module.exports = [
     "word_id": "he_016",
     "word_text": "he",
     "translation": "他",
-    "image_url": "/assets/images/he.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/he.png",
     "ui_blocks": [
       "h",
       "e"
@@ -673,28 +673,28 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/h/",
-        "sound_url": "h_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/h_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "he_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/he_full.mp3",
     "sort_order": 16
   },
   {
     "rule_hall": "Unit 1",
     "word_id": "English_017",
-    "word_text": "English",
+    "word_text": "english",
     "translation": "英语",
-    "image_url": "/assets/images/English.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/english.png",
     "ui_blocks": [
       "E",
       "ng",
@@ -705,41 +705,41 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ŋ/",
-        "sound_url": "ŋ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ŋ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/ʃ/",
-        "sound_url": "ʃ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʃ_isolation.mp3",
         "block_indices": [
           4
         ]
       }
     ],
-    "full_word_audio": "English_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/English_full.mp3",
     "sort_order": 17
   },
   {
@@ -747,7 +747,7 @@ module.exports = [
     "word_id": "she_018",
     "word_text": "she",
     "translation": "她",
-    "image_url": "/assets/images/she.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/she.png",
     "ui_blocks": [
       "sh",
       "e"
@@ -755,20 +755,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/ʃ/",
-        "sound_url": "ʃ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʃ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "she_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/she_full.mp3",
     "sort_order": 18
   },
   {
@@ -776,7 +776,7 @@ module.exports = [
     "word_id": "very_019",
     "word_text": "very",
     "translation": "非常",
-    "image_url": "/assets/images/very.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/very.png",
     "ui_blocks": [
       "v",
       "e",
@@ -786,42 +786,42 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/v/",
-        "sound_url": "v_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/v_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/r/",
-        "sound_url": "r_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/r_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/i/",
-        "sound_url": "i_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/i_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "very_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/very_full.mp3",
     "sort_order": 19
   },
   {
     "rule_hall": "Unit 1",
     "word_id": "UK_020",
-    "word_text": "UK",
+    "word_text": "uk",
     "translation": "英国",
-    "image_url": "/assets/images/UK.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/uk.png",
     "ui_blocks": [
       "U",
       "K",
@@ -830,35 +830,35 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/uː/",
-        "sound_url": "uː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/uː_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "UK_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/UK_full.mp3",
     "sort_order": 20
   },
   {
     "rule_hall": "Unit 1",
     "word_id": "China_021",
-    "word_text": "China",
+    "word_text": "china",
     "translation": "中国",
-    "image_url": "/assets/images/China.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/china.png",
     "ui_blocks": [
       "Ch",
       "i",
@@ -868,42 +868,42 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/tʃ/",
-        "sound_url": "tʃ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/tʃ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/aɪ/",
-        "sound_url": "aɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/aɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "China_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/China_full.mp3",
     "sort_order": 21
   },
   {
     "rule_hall": "Unit 1",
     "word_id": "Canada_022",
-    "word_text": "Canada",
+    "word_text": "canada",
     "translation": "加拿大",
-    "image_url": "/assets/images/Canada.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/canada.png",
     "ui_blocks": [
       "C",
       "a",
@@ -915,56 +915,56 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/æ/",
-        "sound_url": "æ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/æ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/d/",
-        "sound_url": "d_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/d_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           5
         ]
       }
     ],
-    "full_word_audio": "Canada_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/Canada_full.mp3",
     "sort_order": 22
   },
   {
     "rule_hall": "Unit 1",
     "word_id": "USA_023",
-    "word_text": "USA",
+    "word_text": "usa",
     "translation": "美国",
-    "image_url": "/assets/images/USA.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/usa.png",
     "ui_blocks": [
       "U",
       "S",
@@ -973,27 +973,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/uː/",
-        "sound_url": "uː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/uː_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "USA_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/USA_full.mp3",
     "sort_order": 23
   },
   {
@@ -1001,7 +1001,7 @@ module.exports = [
     "word_id": "has_024",
     "word_text": "has",
     "translation": "有",
-    "image_url": "/assets/images/has.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/has.png",
     "ui_blocks": [
       "h",
       "a",
@@ -1010,27 +1010,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/h/",
-        "sound_url": "h_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/h_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/æ/",
-        "sound_url": "æ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/æ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/z/",
-        "sound_url": "z_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/z_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "has_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/has_full.mp3",
     "sort_order": 24
   },
   {
@@ -1038,7 +1038,7 @@ module.exports = [
     "word_id": "long_025",
     "word_text": "long",
     "translation": "长的",
-    "image_url": "/assets/images/long.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/long.png",
     "ui_blocks": [
       "l",
       "o",
@@ -1047,27 +1047,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɒ/",
-        "sound_url": "ɒ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɒ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/ŋ/",
-        "sound_url": "ŋ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ŋ_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "long_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/long_full.mp3",
     "sort_order": 25
   },
   {
@@ -1075,7 +1075,7 @@ module.exports = [
     "word_id": "body_026",
     "word_text": "body",
     "translation": "身体",
-    "image_url": "/assets/images/body.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/body.png",
     "ui_blocks": [
       "b",
       "o",
@@ -1085,34 +1085,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɒ/",
-        "sound_url": "ɒ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɒ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/d/",
-        "sound_url": "d_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/d_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/i/",
-        "sound_url": "i_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/i_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "body_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/body_full.mp3",
     "sort_order": 26
   },
   {
@@ -1120,7 +1120,7 @@ module.exports = [
     "word_id": "short_027",
     "word_text": "short",
     "translation": "短的",
-    "image_url": "/assets/images/short.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/short.png",
     "ui_blocks": [
       "sh",
       "or",
@@ -1129,27 +1129,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/ʃ/",
-        "sound_url": "ʃ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʃ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɔː/",
-        "sound_url": "ɔː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɔː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "short_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/short_full.mp3",
     "sort_order": 27
   },
   {
@@ -1157,7 +1157,7 @@ module.exports = [
     "word_id": "leg_028",
     "word_text": "leg",
     "translation": "腿",
-    "image_url": "/assets/images/leg.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/leg.png",
     "ui_blocks": [
       "l",
       "e",
@@ -1166,27 +1166,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/g/",
-        "sound_url": "g_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/g_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "leg_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/leg_full.mp3",
     "sort_order": 28
   },
   {
@@ -1194,7 +1194,7 @@ module.exports = [
     "word_id": "right_029",
     "word_text": "right",
     "translation": "正确的",
-    "image_url": "/assets/images/right.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/right.png",
     "ui_blocks": [
       "r",
       "igh",
@@ -1203,27 +1203,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/r/",
-        "sound_url": "r_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/r_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/aɪ/",
-        "sound_url": "aɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/aɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "right_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/right_full.mp3",
     "sort_order": 29
   },
   {
@@ -1231,7 +1231,7 @@ module.exports = [
     "word_id": "fat_030",
     "word_text": "fat",
     "translation": "肥的",
-    "image_url": "/assets/images/fat.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/fat.png",
     "ui_blocks": [
       "f",
       "a",
@@ -1240,27 +1240,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/æ/",
-        "sound_url": "æ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/æ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "fat_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/fat_full.mp3",
     "sort_order": 30
   },
   {
@@ -1268,7 +1268,7 @@ module.exports = [
     "word_id": "thin_031",
     "word_text": "thin",
     "translation": "薄的",
-    "image_url": "/assets/images/thin.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/thin.png",
     "ui_blocks": [
       "th",
       "i",
@@ -1277,27 +1277,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/θ/",
-        "sound_url": "θ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/θ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "thin_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/thin_full.mp3",
     "sort_order": 31
   },
   {
@@ -1305,7 +1305,7 @@ module.exports = [
     "word_id": "slow_032",
     "word_text": "slow",
     "translation": "慢的",
-    "image_url": "/assets/images/slow.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/slow.png",
     "ui_blocks": [
       "s",
       "l",
@@ -1314,27 +1314,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/əʊ/",
-        "sound_url": "əʊ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/əʊ_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "slow_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/slow_full.mp3",
     "sort_order": 32
   },
   {
@@ -1342,7 +1342,7 @@ module.exports = [
     "word_id": "love_033",
     "word_text": "love",
     "translation": "爱",
-    "image_url": "/assets/images/love.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/love.png",
     "ui_blocks": [
       "l",
       "o",
@@ -1352,27 +1352,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ʌ/",
-        "sound_url": "ʌ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʌ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/v/",
-        "sound_url": "v_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/v_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "love_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/love_full.mp3",
     "sort_order": 33
   },
   {
@@ -1380,7 +1380,7 @@ module.exports = [
     "word_id": "tail_034",
     "word_text": "tail",
     "translation": "尾巴",
-    "image_url": "/assets/images/tail.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/tail.png",
     "ui_blocks": [
       "t",
       "ai",
@@ -1389,27 +1389,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "tail_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/tail_full.mp3",
     "sort_order": 34
   },
   {
@@ -1417,7 +1417,7 @@ module.exports = [
     "word_id": "her_035",
     "word_text": "her",
     "translation": "她的",
-    "image_url": "/assets/images/her.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/her.png",
     "ui_blocks": [
       "h",
       "er"
@@ -1425,20 +1425,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/h/",
-        "sound_url": "h_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/h_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɜː/",
-        "sound_url": "ɜː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɜː_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "her_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/her_full.mp3",
     "sort_order": 35
   },
   {
@@ -1446,7 +1446,7 @@ module.exports = [
     "word_id": "gift_036",
     "word_text": "gift",
     "translation": "礼物",
-    "image_url": "/assets/images/gift.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/gift.png",
     "ui_blocks": [
       "g",
       "i",
@@ -1456,34 +1456,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/g/",
-        "sound_url": "g_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/g_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "gift_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/gift_full.mp3",
     "sort_order": 36
   },
   {
@@ -1491,7 +1491,7 @@ module.exports = [
     "word_id": "picture_037",
     "word_text": "picture",
     "translation": "图画",
-    "image_url": "/assets/images/picture.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/picture.png",
     "ui_blocks": [
       "p",
       "i",
@@ -1502,41 +1502,41 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           4
         ]
       }
     ],
-    "full_word_audio": "picture_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/picture_full.mp3",
     "sort_order": 37
   },
   {
@@ -1544,7 +1544,7 @@ module.exports = [
     "word_id": "card_038",
     "word_text": "card",
     "translation": "卡片",
-    "image_url": "/assets/images/card.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/card.png",
     "ui_blocks": [
       "c",
       "ar",
@@ -1553,27 +1553,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɑː/",
-        "sound_url": "ɑː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɑː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/d/",
-        "sound_url": "d_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/d_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "card_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/card_full.mp3",
     "sort_order": 38
   },
   {
@@ -1581,7 +1581,7 @@ module.exports = [
     "word_id": "sing_039",
     "word_text": "sing",
     "translation": "唱",
-    "image_url": "/assets/images/sing.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/sing.png",
     "ui_blocks": [
       "s",
       "i",
@@ -1590,27 +1590,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/ŋ/",
-        "sound_url": "ŋ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ŋ_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "sing_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/sing_full.mp3",
     "sort_order": 39
   },
   {
@@ -1618,7 +1618,7 @@ module.exports = [
     "word_id": "dance_040",
     "word_text": "dance",
     "translation": "跳舞",
-    "image_url": "/assets/images/dance.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/dance.png",
     "ui_blocks": [
       "d",
       "a",
@@ -1628,34 +1628,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/d/",
-        "sound_url": "d_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/d_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɑː/",
-        "sound_url": "ɑː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɑː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "dance_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/dance_full.mp3",
     "sort_order": 40
   },
   {
@@ -1663,7 +1663,7 @@ module.exports = [
     "word_id": "face_041",
     "word_text": "face",
     "translation": "脸",
-    "image_url": "/assets/images/face.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/face.png",
     "ui_blocks": [
       "f",
       "a",
@@ -1673,14 +1673,14 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           1,
           3
@@ -1688,13 +1688,13 @@ module.exports = [
       },
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "face_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/face_full.mp3",
     "sort_order": 41
   },
   {
@@ -1702,7 +1702,7 @@ module.exports = [
     "word_id": "all_042",
     "word_text": "all",
     "translation": "所有",
-    "image_url": "/assets/images/all.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/all.png",
     "ui_blocks": [
       "a",
       "ll"
@@ -1710,20 +1710,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/ɔː/",
-        "sound_url": "ɔː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɔː_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "all_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/all_full.mp3",
     "sort_order": 42
   },
   {
@@ -1731,7 +1731,7 @@ module.exports = [
     "word_id": "so_043",
     "word_text": "so",
     "translation": "那么",
-    "image_url": "/assets/images/so.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/so.png",
     "ui_blocks": [
       "s",
       "o"
@@ -1739,20 +1739,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/əʊ/",
-        "sound_url": "əʊ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/əʊ_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "so_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/so_full.mp3",
     "sort_order": 43
   },
   {
@@ -1760,7 +1760,7 @@ module.exports = [
     "word_id": "talk_044",
     "word_text": "talk",
     "translation": "说",
-    "image_url": "/assets/images/talk.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/talk.png",
     "ui_blocks": [
       "t",
       "a",
@@ -1770,27 +1770,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɔː/",
-        "sound_url": "ɔː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɔː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "talk_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/talk_full.mp3",
     "sort_order": 44
   },
   {
@@ -1798,7 +1798,7 @@ module.exports = [
     "word_id": "song_045",
     "word_text": "song",
     "translation": "歌曲",
-    "image_url": "/assets/images/song.png",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/song.png",
     "ui_blocks": [
       "s",
       "o",
@@ -1807,27 +1807,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɒ/",
-        "sound_url": "ɒ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɒ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/ŋ/",
-        "sound_url": "ŋ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ŋ_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "song_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/song_full.mp3",
     "sort_order": 45
   },
   {
@@ -1835,20 +1835,20 @@ module.exports = [
     "word_id": "or_046",
     "word_text": "or",
     "translation": "或者",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/or.png",
     "ui_blocks": [
       "or"
     ],
     "phonemes": [
       {
         "phonetic": "/ɔː/",
-        "sound_url": "ɔː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɔː_isolation.mp3",
         "block_indices": [
           0
         ]
       }
     ],
-    "full_word_audio": "or_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/or_full.mp3",
     "sort_order": 46
   },
   {
@@ -1856,7 +1856,7 @@ module.exports = [
     "word_id": "much_047",
     "word_text": "much",
     "translation": "大量",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/much.png",
     "ui_blocks": [
       "m",
       "u",
@@ -1865,27 +1865,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ʌ/",
-        "sound_url": "ʌ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʌ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/tʃ/",
-        "sound_url": "tʃ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/tʃ_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "much_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/much_full.mp3",
     "sort_order": 47
   },
   {
@@ -1893,7 +1893,7 @@ module.exports = [
     "word_id": "eraser_048",
     "word_text": "eraser",
     "translation": "橡皮",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/eraser.png",
     "ui_blocks": [
       "e",
       "r",
@@ -1904,41 +1904,41 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/r/",
-        "sound_url": "r_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/r_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           4
         ]
       }
     ],
-    "full_word_audio": "eraser_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/eraser_full.mp3",
     "sort_order": 48
   },
   {
@@ -1946,7 +1946,7 @@ module.exports = [
     "word_id": "find_049",
     "word_text": "find",
     "translation": "找到",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/find.png",
     "ui_blocks": [
       "f",
       "i",
@@ -1956,34 +1956,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/aɪ/",
-        "sound_url": "aɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/aɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/d/",
-        "sound_url": "d_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/d_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "find_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/find_full.mp3",
     "sort_order": 49
   },
   {
@@ -1991,7 +1991,7 @@ module.exports = [
     "word_id": "ruler_050",
     "word_text": "ruler",
     "translation": "直尺",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/ruler.png",
     "ui_blocks": [
       "r",
       "u",
@@ -2001,34 +2001,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/r/",
-        "sound_url": "r_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/r_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/uː/",
-        "sound_url": "uː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/uː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "ruler_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/ruler_full.mp3",
     "sort_order": 50
   },
   {
@@ -2036,7 +2036,7 @@ module.exports = [
     "word_id": "pen_051",
     "word_text": "pen",
     "translation": "钢笔",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/pen.png",
     "ui_blocks": [
       "p",
       "e",
@@ -2045,27 +2045,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "pen_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/pen_full.mp3",
     "sort_order": 51
   },
   {
@@ -2073,7 +2073,7 @@ module.exports = [
     "word_id": "pencil_052",
     "word_text": "pencil",
     "translation": "铅笔",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/pencil.png",
     "ui_blocks": [
       "p",
       "e",
@@ -2085,48 +2085,48 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           5
         ]
       }
     ],
-    "full_word_audio": "pencil_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/pencil_full.mp3",
     "sort_order": 52
   },
   {
@@ -2134,7 +2134,7 @@ module.exports = [
     "word_id": "book_053",
     "word_text": "book",
     "translation": "书",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/book.png",
     "ui_blocks": [
       "b",
       "oo",
@@ -2143,27 +2143,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ʊ/",
-        "sound_url": "ʊ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʊ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "book_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/book_full.mp3",
     "sort_order": 53
   },
   {
@@ -2171,7 +2171,7 @@ module.exports = [
     "word_id": "bag_054",
     "word_text": "bag",
     "translation": "包",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/bag.png",
     "ui_blocks": [
       "b",
       "a",
@@ -2180,27 +2180,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/æ/",
-        "sound_url": "æ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/æ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/g/",
-        "sound_url": "g_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/g_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "bag_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/bag_full.mp3",
     "sort_order": 54
   },
   {
@@ -2208,7 +2208,7 @@ module.exports = [
     "word_id": "paper_055",
     "word_text": "paper",
     "translation": "纸",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/paper.png",
     "ui_blocks": [
       "p",
       "a",
@@ -2218,34 +2218,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "paper_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/paper_full.mp3",
     "sort_order": 55
   },
   {
@@ -2253,7 +2253,7 @@ module.exports = [
     "word_id": "these_056",
     "word_text": "these",
     "translation": "这些",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/these.png",
     "ui_blocks": [
       "th",
       "e",
@@ -2263,14 +2263,14 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/ð/",
-        "sound_url": "ð_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ð_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           1,
           4
@@ -2278,13 +2278,13 @@ module.exports = [
       },
       {
         "phonetic": "/z/",
-        "sound_url": "z_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/z_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "these_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/these_full.mp3",
     "sort_order": 56
   },
   {
@@ -2292,7 +2292,7 @@ module.exports = [
     "word_id": "see_057",
     "word_text": "see",
     "translation": "看见",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/see.png",
     "ui_blocks": [
       "s",
       "ee"
@@ -2300,20 +2300,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "see_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/see_full.mp3",
     "sort_order": 57
   },
   {
@@ -2321,7 +2321,7 @@ module.exports = [
     "word_id": "smell_058",
     "word_text": "smell",
     "translation": "闻",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/smell.png",
     "ui_blocks": [
       "s",
       "m",
@@ -2331,34 +2331,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "smell_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/smell_full.mp3",
     "sort_order": 58
   },
   {
@@ -2366,7 +2366,7 @@ module.exports = [
     "word_id": "taste_059",
     "word_text": "taste",
     "translation": "尝",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/taste.png",
     "ui_blocks": [
       "t",
       "a",
@@ -2377,14 +2377,14 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           1,
           4
@@ -2392,20 +2392,20 @@ module.exports = [
       },
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "taste_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/taste_full.mp3",
     "sort_order": 59
   },
   {
@@ -2413,7 +2413,7 @@ module.exports = [
     "word_id": "hear_060",
     "word_text": "hear",
     "translation": "听到",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/hear.png",
     "ui_blocks": [
       "h",
       "ear"
@@ -2421,20 +2421,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/h/",
-        "sound_url": "h_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/h_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɪə/",
-        "sound_url": "ɪə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪə_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "hear_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/hear_full.mp3",
     "sort_order": 60
   },
   {
@@ -2442,7 +2442,7 @@ module.exports = [
     "word_id": "touch_061",
     "word_text": "touch",
     "translation": "触摸",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/touch.png",
     "ui_blocks": [
       "t",
       "ou",
@@ -2451,27 +2451,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ʌ/",
-        "sound_url": "ʌ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʌ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/tʃ/",
-        "sound_url": "tʃ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/tʃ_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "touch_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/touch_full.mp3",
     "sort_order": 61
   },
   {
@@ -2479,7 +2479,7 @@ module.exports = [
     "word_id": "learn_062",
     "word_text": "learn",
     "translation": "学习",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/learn.png",
     "ui_blocks": [
       "l",
       "ear",
@@ -2488,27 +2488,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɜː/",
-        "sound_url": "ɜː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɜː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "learn_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/learn_full.mp3",
     "sort_order": 62
   },
   {
@@ -2516,7 +2516,7 @@ module.exports = [
     "word_id": "nose_063",
     "word_text": "nose",
     "translation": "鼻子",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/nose.png",
     "ui_blocks": [
       "n",
       "o",
@@ -2526,14 +2526,14 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/əʊ/",
-        "sound_url": "əʊ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/əʊ_isolation.mp3",
         "block_indices": [
           1,
           3
@@ -2541,13 +2541,13 @@ module.exports = [
       },
       {
         "phonetic": "/z/",
-        "sound_url": "z_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/z_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "nose_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/nose_full.mp3",
     "sort_order": 63
   },
   {
@@ -2555,7 +2555,7 @@ module.exports = [
     "word_id": "tongue_064",
     "word_text": "tongue",
     "translation": "舌头",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/tongue.png",
     "ui_blocks": [
       "t",
       "o",
@@ -2565,27 +2565,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ʌ/",
-        "sound_url": "ʌ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʌ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/ŋ/",
-        "sound_url": "ŋ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ŋ_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "tongue_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/tongue_full.mp3",
     "sort_order": 64
   },
   {
@@ -2593,7 +2593,7 @@ module.exports = [
     "word_id": "class_065",
     "word_text": "class",
     "translation": "班级",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/class.png",
     "ui_blocks": [
       "c",
       "l",
@@ -2603,34 +2603,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/ɑː/",
-        "sound_url": "ɑː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɑː_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "class_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/class_full.mp3",
     "sort_order": 65
   },
   {
@@ -2638,7 +2638,7 @@ module.exports = [
     "word_id": "computer_066",
     "word_text": "computer",
     "translation": "电脑",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/computer.png",
     "ui_blocks": [
       "c",
       "o",
@@ -2651,55 +2651,55 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/uː/",
-        "sound_url": "uː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/uː_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           5
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           6
         ]
       }
     ],
-    "full_word_audio": "computer_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/computer_full.mp3",
     "sort_order": 66
   },
   {
@@ -2707,7 +2707,7 @@ module.exports = [
     "word_id": "breakfast_067",
     "word_text": "breakfast",
     "translation": "早餐",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/breakfast.png",
     "ui_blocks": [
       "b",
       "r",
@@ -2721,62 +2721,62 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/r/",
-        "sound_url": "r_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/r_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           5
         ]
       },
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           6
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           7
         ]
       }
     ],
-    "full_word_audio": "breakfast_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/breakfast_full.mp3",
     "sort_order": 67
   },
   {
@@ -2784,7 +2784,7 @@ module.exports = [
     "word_id": "time_068",
     "word_text": "time",
     "translation": "时间",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/time.png",
     "ui_blocks": [
       "t",
       "i",
@@ -2794,14 +2794,14 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/aɪ/",
-        "sound_url": "aɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/aɪ_isolation.mp3",
         "block_indices": [
           1,
           3
@@ -2809,13 +2809,13 @@ module.exports = [
       },
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "time_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/time_full.mp3",
     "sort_order": 68
   },
   {
@@ -2823,7 +2823,7 @@ module.exports = [
     "word_id": "bread_069",
     "word_text": "bread",
     "translation": "面包",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/bread.png",
     "ui_blocks": [
       "b",
       "r",
@@ -2833,34 +2833,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/r/",
-        "sound_url": "r_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/r_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/d/",
-        "sound_url": "d_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/d_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "bread_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/bread_full.mp3",
     "sort_order": 69
   },
   {
@@ -2868,7 +2868,7 @@ module.exports = [
     "word_id": "egg_070",
     "word_text": "egg",
     "translation": "蛋",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/egg.png",
     "ui_blocks": [
       "e",
       "gg"
@@ -2876,20 +2876,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/g/",
-        "sound_url": "g_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/g_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "egg_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/egg_full.mp3",
     "sort_order": 70
   },
   {
@@ -2897,7 +2897,7 @@ module.exports = [
     "word_id": "milk_071",
     "word_text": "milk",
     "translation": "牛奶",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/milk.png",
     "ui_blocks": [
       "m",
       "i",
@@ -2907,34 +2907,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "milk_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/milk_full.mp3",
     "sort_order": 71
   },
   {
@@ -2942,7 +2942,7 @@ module.exports = [
     "word_id": "noodle_072",
     "word_text": "noodle",
     "translation": "面条",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/noodle.png",
     "ui_blocks": [
       "n",
       "oo",
@@ -2953,34 +2953,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/uː/",
-        "sound_url": "uː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/uː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/d/",
-        "sound_url": "d_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/d_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "noodle_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/noodle_full.mp3",
     "sort_order": 72
   },
   {
@@ -2988,7 +2988,7 @@ module.exports = [
     "word_id": "juice_073",
     "word_text": "juice",
     "translation": "果汁",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/juice.png",
     "ui_blocks": [
       "j",
       "u",
@@ -2999,14 +2999,14 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/dʒ/",
-        "sound_url": "dʒ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/dʒ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/uː/",
-        "sound_url": "uː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/uː_isolation.mp3",
         "block_indices": [
           1,
           4
@@ -3014,13 +3014,13 @@ module.exports = [
       },
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "juice_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/juice_full.mp3",
     "sort_order": 73
   },
   {
@@ -3028,7 +3028,7 @@ module.exports = [
     "word_id": "rice_074",
     "word_text": "rice",
     "translation": "大米",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/rice.png",
     "ui_blocks": [
       "r",
       "i",
@@ -3038,14 +3038,14 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/r/",
-        "sound_url": "r_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/r_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/aɪ/",
-        "sound_url": "aɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/aɪ_isolation.mp3",
         "block_indices": [
           1,
           3
@@ -3053,13 +3053,13 @@ module.exports = [
       },
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "rice_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/rice_full.mp3",
     "sort_order": 74
   },
   {
@@ -3067,7 +3067,7 @@ module.exports = [
     "word_id": "meat_075",
     "word_text": "meat",
     "translation": "肉",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/meat.png",
     "ui_blocks": [
       "m",
       "ea",
@@ -3076,27 +3076,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "meat_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/meat_full.mp3",
     "sort_order": 75
   },
   {
@@ -3104,7 +3104,7 @@ module.exports = [
     "word_id": "vegetable_076",
     "word_text": "vegetable",
     "translation": "蔬菜",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/vegetable.png",
     "ui_blocks": [
       "v",
       "e",
@@ -3119,62 +3119,62 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/v/",
-        "sound_url": "v_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/v_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/g/",
-        "sound_url": "g_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/g_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           5
         ]
       },
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           6
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           7
         ]
       }
     ],
-    "full_word_audio": "vegetable_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/vegetable_full.mp3",
     "sort_order": 76
   },
   {
@@ -3182,7 +3182,7 @@ module.exports = [
     "word_id": "healthy_077",
     "word_text": "healthy",
     "translation": "健康的",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/healthy.png",
     "ui_blocks": [
       "h",
       "ea",
@@ -3193,41 +3193,41 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/h/",
-        "sound_url": "h_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/h_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/θ/",
-        "sound_url": "θ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/θ_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/i/",
-        "sound_url": "i_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/i_isolation.mp3",
         "block_indices": [
           4
         ]
       }
     ],
-    "full_word_audio": "healthy_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/healthy_full.mp3",
     "sort_order": 77
   },
   {
@@ -3235,7 +3235,7 @@ module.exports = [
     "word_id": "plate_078",
     "word_text": "plate",
     "translation": "盘子",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/plate.png",
     "ui_blocks": [
       "p",
       "l",
@@ -3246,21 +3246,21 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           2,
           4
@@ -3268,13 +3268,13 @@ module.exports = [
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "plate_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/plate_full.mp3",
     "sort_order": 78
   },
   {
@@ -3282,7 +3282,7 @@ module.exports = [
     "word_id": "soup_079",
     "word_text": "soup",
     "translation": "汤",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/soup.png",
     "ui_blocks": [
       "s",
       "ou",
@@ -3291,27 +3291,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/uː/",
-        "sound_url": "uː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/uː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "soup_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/soup_full.mp3",
     "sort_order": 79
   },
   {
@@ -3319,7 +3319,7 @@ module.exports = [
     "word_id": "fruit_080",
     "word_text": "fruit",
     "translation": "水果",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/fruit.png",
     "ui_blocks": [
       "f",
       "r",
@@ -3329,34 +3329,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/r/",
-        "sound_url": "r_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/r_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/uː/",
-        "sound_url": "uː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/uː_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "fruit_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/fruit_full.mp3",
     "sort_order": 80
   },
   {
@@ -3364,7 +3364,7 @@ module.exports = [
     "word_id": "colourful_081",
     "word_text": "colourful",
     "translation": "多彩的",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/colourful.png",
     "ui_blocks": [
       "c",
       "o",
@@ -3378,62 +3378,62 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ʌ/",
-        "sound_url": "ʌ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʌ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/r/",
-        "sound_url": "r_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/r_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           5
         ]
       },
       {
         "phonetic": "/ʊ/",
-        "sound_url": "ʊ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʊ_isolation.mp3",
         "block_indices": [
           6
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           7
         ]
       }
     ],
-    "full_word_audio": "colourful_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/colourful_full.mp3",
     "sort_order": 81
   },
   {
@@ -3441,7 +3441,7 @@ module.exports = [
     "word_id": "candy_082",
     "word_text": "candy",
     "translation": "糖果",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/candy.png",
     "ui_blocks": [
       "c",
       "a",
@@ -3452,41 +3452,41 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/æ/",
-        "sound_url": "æ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/æ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/d/",
-        "sound_url": "d_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/d_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/i/",
-        "sound_url": "i_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/i_isolation.mp3",
         "block_indices": [
           4
         ]
       }
     ],
-    "full_word_audio": "candy_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/candy_full.mp3",
     "sort_order": 82
   },
   {
@@ -3494,7 +3494,7 @@ module.exports = [
     "word_id": "yummy_083",
     "word_text": "yummy",
     "translation": "好吃的",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/yummy.png",
     "ui_blocks": [
       "y",
       "u",
@@ -3505,34 +3505,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/j/",
-        "sound_url": "j_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/j_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ʌ/",
-        "sound_url": "ʌ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʌ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/i/",
-        "sound_url": "i_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/i_isolation.mp3",
         "block_indices": [
           4
         ]
       }
     ],
-    "full_word_audio": "yummy_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/yummy_full.mp3",
     "sort_order": 83
   },
   {
@@ -3540,7 +3540,7 @@ module.exports = [
     "word_id": "at_084",
     "word_text": "at",
     "translation": "在",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/at.png",
     "ui_blocks": [
       "a",
       "t"
@@ -3548,20 +3548,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/æ/",
-        "sound_url": "æ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/æ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "at_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/at_full.mp3",
     "sort_order": 84
   },
   {
@@ -3569,7 +3569,7 @@ module.exports = [
     "word_id": "boat_085",
     "word_text": "boat",
     "translation": "小船",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/boat.png",
     "ui_blocks": [
       "b",
       "oa",
@@ -3578,27 +3578,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/əʊ/",
-        "sound_url": "əʊ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/əʊ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "boat_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/boat_full.mp3",
     "sort_order": 85
   },
   {
@@ -3606,7 +3606,7 @@ module.exports = [
     "word_id": "cool_086",
     "word_text": "cool",
     "translation": "凉爽的",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/cool.png",
     "ui_blocks": [
       "c",
       "oo",
@@ -3615,27 +3615,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/uː/",
-        "sound_url": "uː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/uː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "cool_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/cool_full.mp3",
     "sort_order": 86
   },
   {
@@ -3643,7 +3643,7 @@ module.exports = [
     "word_id": "keep_087",
     "word_text": "keep",
     "translation": "保持",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/keep.png",
     "ui_blocks": [
       "k",
       "ee",
@@ -3652,27 +3652,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "keep_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/keep_full.mp3",
     "sort_order": 87
   },
   {
@@ -3680,7 +3680,7 @@ module.exports = [
     "word_id": "home_088",
     "word_text": "home",
     "translation": "家",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/home.png",
     "ui_blocks": [
       "h",
       "o",
@@ -3690,14 +3690,14 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/h/",
-        "sound_url": "h_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/h_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/əʊ/",
-        "sound_url": "əʊ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/əʊ_isolation.mp3",
         "block_indices": [
           1,
           3
@@ -3705,13 +3705,13 @@ module.exports = [
       },
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "home_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/home_full.mp3",
     "sort_order": 88
   },
   {
@@ -3719,7 +3719,7 @@ module.exports = [
     "word_id": "ball_089",
     "word_text": "ball",
     "translation": "球",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/ball.png",
     "ui_blocks": [
       "b",
       "a",
@@ -3728,27 +3728,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɔː/",
-        "sound_url": "ɔː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɔː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "ball_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/ball_full.mp3",
     "sort_order": 89
   },
   {
@@ -3756,7 +3756,7 @@ module.exports = [
     "word_id": "doll_090",
     "word_text": "doll",
     "translation": "玩偶",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/doll.png",
     "ui_blocks": [
       "d",
       "o",
@@ -3765,27 +3765,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/d/",
-        "sound_url": "d_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/d_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɒ/",
-        "sound_url": "ɒ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɒ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "doll_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/doll_full.mp3",
     "sort_order": 90
   },
   {
@@ -3793,7 +3793,7 @@ module.exports = [
     "word_id": "car_091",
     "word_text": "car",
     "translation": "汽车",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/car.png",
     "ui_blocks": [
       "c",
       "ar"
@@ -3801,20 +3801,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɑː/",
-        "sound_url": "ɑː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɑː_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "car_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/car_full.mp3",
     "sort_order": 91
   },
   {
@@ -3822,7 +3822,7 @@ module.exports = [
     "word_id": "on_092",
     "word_text": "on",
     "translation": "在...上",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/on.png",
     "ui_blocks": [
       "o",
       "n"
@@ -3830,20 +3830,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/ɒ/",
-        "sound_url": "ɒ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɒ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "on_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/on_full.mp3",
     "sort_order": 92
   },
   {
@@ -3851,7 +3851,7 @@ module.exports = [
     "word_id": "shelf_093",
     "word_text": "shelf",
     "translation": "架子",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/shelf.png",
     "ui_blocks": [
       "sh",
       "e",
@@ -3861,34 +3861,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/ʃ/",
-        "sound_url": "ʃ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʃ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "shelf_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/shelf_full.mp3",
     "sort_order": 93
   },
   {
@@ -3896,7 +3896,7 @@ module.exports = [
     "word_id": "in_094",
     "word_text": "in",
     "translation": "在...里",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/in.png",
     "ui_blocks": [
       "i",
       "n"
@@ -3904,20 +3904,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "in_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/in_full.mp3",
     "sort_order": 94
   },
   {
@@ -3925,7 +3925,7 @@ module.exports = [
     "word_id": "box_095",
     "word_text": "box",
     "translation": "盒子",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/box.png",
     "ui_blocks": [
       "b",
       "o",
@@ -3934,27 +3934,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɒ/",
-        "sound_url": "ɒ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɒ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/ks/",
-        "sound_url": "ks_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ks_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "box_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/box_full.mp3",
     "sort_order": 95
   },
   {
@@ -3962,7 +3962,7 @@ module.exports = [
     "word_id": "cap_096",
     "word_text": "cap",
     "translation": "帽子",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/cap.png",
     "ui_blocks": [
       "c",
       "a",
@@ -3971,27 +3971,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/æ/",
-        "sound_url": "æ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/æ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "cap_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/cap_full.mp3",
     "sort_order": 96
   },
   {
@@ -3999,7 +3999,7 @@ module.exports = [
     "word_id": "map_097",
     "word_text": "map",
     "translation": "地图",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/map.png",
     "ui_blocks": [
       "m",
       "a",
@@ -4008,27 +4008,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/m/",
-        "sound_url": "m_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/m_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/æ/",
-        "sound_url": "æ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/æ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "map_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/map_full.mp3",
     "sort_order": 97
   },
   {
@@ -4036,7 +4036,7 @@ module.exports = [
     "word_id": "under_098",
     "word_text": "under",
     "translation": "在...下面",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/under.png",
     "ui_blocks": [
       "u",
       "n",
@@ -4046,34 +4046,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/ʌ/",
-        "sound_url": "ʌ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʌ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/d/",
-        "sound_url": "d_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/d_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "under_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/under_full.mp3",
     "sort_order": 98
   },
   {
@@ -4081,7 +4081,7 @@ module.exports = [
     "word_id": "still_099",
     "word_text": "still",
     "translation": "仍然",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/still.png",
     "ui_blocks": [
       "s",
       "t",
@@ -4091,34 +4091,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "still_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/still_full.mp3",
     "sort_order": 99
   },
   {
@@ -4126,7 +4126,7 @@ module.exports = [
     "word_id": "put_100",
     "word_text": "put",
     "translation": "放",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/put.png",
     "ui_blocks": [
       "p",
       "u",
@@ -4135,27 +4135,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ʊ/",
-        "sound_url": "ʊ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ʊ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "put_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/put_full.mp3",
     "sort_order": 100
   },
   {
@@ -4163,7 +4163,7 @@ module.exports = [
     "word_id": "fifteen_101",
     "word_text": "fifteen",
     "translation": "十五",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/fifteen.png",
     "ui_blocks": [
       "f",
       "i",
@@ -4175,48 +4175,48 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           5
         ]
       }
     ],
-    "full_word_audio": "fifteen_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/fifteen_full.mp3",
     "sort_order": 101
   },
   {
@@ -4224,7 +4224,7 @@ module.exports = [
     "word_id": "twelve_102",
     "word_text": "twelve",
     "translation": "十二",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/twelve.png",
     "ui_blocks": [
       "t",
       "w",
@@ -4236,41 +4236,41 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/w/",
-        "sound_url": "w_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/w_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/v/",
-        "sound_url": "v_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/v_isolation.mp3",
         "block_indices": [
           4
         ]
       }
     ],
-    "full_word_audio": "twelve_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/twelve_full.mp3",
     "sort_order": 102
   },
   {
@@ -4278,7 +4278,7 @@ module.exports = [
     "word_id": "fourteen_103",
     "word_text": "fourteen",
     "translation": "十四",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/fourteen.png",
     "ui_blocks": [
       "f",
       "our",
@@ -4289,41 +4289,41 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/f/",
-        "sound_url": "f_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/f_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɔː/",
-        "sound_url": "ɔː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɔː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           4
         ]
       }
     ],
-    "full_word_audio": "fourteen_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/fourteen_full.mp3",
     "sort_order": 103
   },
   {
@@ -4331,7 +4331,7 @@ module.exports = [
     "word_id": "thirteen_104",
     "word_text": "thirteen",
     "translation": "十三",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/thirteen.png",
     "ui_blocks": [
       "th",
       "ir",
@@ -4342,41 +4342,41 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/θ/",
-        "sound_url": "θ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/θ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɜː/",
-        "sound_url": "ɜː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɜː_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           4
         ]
       }
     ],
-    "full_word_audio": "thirteen_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/thirteen_full.mp3",
     "sort_order": 104
   },
   {
@@ -4384,7 +4384,7 @@ module.exports = [
     "word_id": "eleven_105",
     "word_text": "eleven",
     "translation": "十一",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/eleven.png",
     "ui_blocks": [
       "e",
       "l",
@@ -4396,48 +4396,48 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/l/",
-        "sound_url": "l_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/l_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/v/",
-        "sound_url": "v_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/v_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           5
         ]
       }
     ],
-    "full_word_audio": "eleven_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/eleven_full.mp3",
     "sort_order": 105
   },
   {
@@ -4445,7 +4445,7 @@ module.exports = [
     "word_id": "twenty_106",
     "word_text": "twenty",
     "translation": "二十",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/twenty.png",
     "ui_blocks": [
       "t",
       "w",
@@ -4457,48 +4457,48 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/w/",
-        "sound_url": "w_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/w_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/i/",
-        "sound_url": "i_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/i_isolation.mp3",
         "block_indices": [
           5
         ]
       }
     ],
-    "full_word_audio": "twenty_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/twenty_full.mp3",
     "sort_order": 106
   },
   {
@@ -4506,7 +4506,7 @@ module.exports = [
     "word_id": "seventeen_107",
     "word_text": "seventeen",
     "translation": "十七",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/seventeen.png",
     "ui_blocks": [
       "s",
       "e",
@@ -4520,62 +4520,62 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/e/",
-        "sound_url": "e_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/e_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/v/",
-        "sound_url": "v_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/v_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/ə/",
-        "sound_url": "ə_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ə_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           5
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           6
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           7
         ]
       }
     ],
-    "full_word_audio": "seventeen_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/seventeen_full.mp3",
     "sort_order": 107
   },
   {
@@ -4583,7 +4583,7 @@ module.exports = [
     "word_id": "sixteen_108",
     "word_text": "sixteen",
     "translation": "十六",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/sixteen.png",
     "ui_blocks": [
       "s",
       "i",
@@ -4595,48 +4595,48 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/s/",
-        "sound_url": "s_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/s_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/ɪ/",
-        "sound_url": "ɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/ks/",
-        "sound_url": "ks_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/ks_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           3
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           5
         ]
       }
     ],
-    "full_word_audio": "sixteen_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/sixteen_full.mp3",
     "sort_order": 108
   },
   {
@@ -4644,7 +4644,7 @@ module.exports = [
     "word_id": "eighteen_109",
     "word_text": "eighteen",
     "translation": "十八",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/eighteen.png",
     "ui_blocks": [
       "eigh",
       "t",
@@ -4654,34 +4654,34 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           3
         ]
       }
     ],
-    "full_word_audio": "eighteen_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/eighteen_full.mp3",
     "sort_order": 109
   },
   {
@@ -4689,7 +4689,7 @@ module.exports = [
     "word_id": "nineteen_110",
     "word_text": "nineteen",
     "translation": "十九",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/nineteen.png",
     "ui_blocks": [
       "n",
       "i",
@@ -4702,14 +4702,14 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/aɪ/",
-        "sound_url": "aɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/aɪ_isolation.mp3",
         "block_indices": [
           1,
           3
@@ -4717,34 +4717,34 @@ module.exports = [
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           2
         ]
       },
       {
         "phonetic": "/t/",
-        "sound_url": "t_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/t_isolation.mp3",
         "block_indices": [
           4
         ]
       },
       {
         "phonetic": "/iː/",
-        "sound_url": "iː_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/iː_isolation.mp3",
         "block_indices": [
           5
         ]
       },
       {
         "phonetic": "/n/",
-        "sound_url": "n_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/n_isolation.mp3",
         "block_indices": [
           6
         ]
       }
     ],
-    "full_word_audio": "nineteen_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/nineteen_full.mp3",
     "sort_order": 110
   },
   {
@@ -4752,7 +4752,7 @@ module.exports = [
     "word_id": "pay_111",
     "word_text": "pay",
     "translation": "付钱",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/pay.png",
     "ui_blocks": [
       "p",
       "ay"
@@ -4760,20 +4760,20 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/p/",
-        "sound_url": "p_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/p_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/eɪ/",
-        "sound_url": "eɪ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/eɪ_isolation.mp3",
         "block_indices": [
           1
         ]
       }
     ],
-    "full_word_audio": "pay_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/pay_full.mp3",
     "sort_order": 111
   },
   {
@@ -4781,7 +4781,7 @@ module.exports = [
     "word_id": "back_112",
     "word_text": "back",
     "translation": "回到原处",
-    "image_url": "",
+    "image_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/images/back.png",
     "ui_blocks": [
       "b",
       "a",
@@ -4790,27 +4790,27 @@ module.exports = [
     "phonemes": [
       {
         "phonetic": "/b/",
-        "sound_url": "b_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/b_isolation.mp3",
         "block_indices": [
           0
         ]
       },
       {
         "phonetic": "/æ/",
-        "sound_url": "æ_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/æ_isolation.mp3",
         "block_indices": [
           1
         ]
       },
       {
         "phonetic": "/k/",
-        "sound_url": "k_isolation.mp3",
+        "sound_url": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/ipa/k_isolation.mp3",
         "block_indices": [
           2
         ]
       }
     ],
-    "full_word_audio": "back_full.mp3",
+    "full_word_audio": "cloud://cloud1-9ge9jv6u7d5e2fde.636c-cloud1-9ge9jv6u7d5e2fde-1384469939/assets/audio/words/back_full.mp3",
     "sort_order": 112
   }
 ];

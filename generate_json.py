@@ -77,11 +77,12 @@ def generate_js(input_csv, output_js, audio_dir):
             try:
                 ui_blocks, phonemes = parse_breakdown(row['breakdown'].strip(), available_sounds)
                 
-                # 自动探测图片后缀
+                # 自动探测图片后缀，并生成云存储路径
                 image_url = ""
+                ENV_ID = "cloud1-9ge9jv6u7d5e2fde"
                 for ext in ['.png', '.jpg', '.jpeg']:
                     if os.path.exists(os.path.join("miniprogram/assets/images", f"{word_text}{ext}")):
-                        image_url = f"/assets/images/{word_text}{ext}"
+                        image_url = f"cloud://{ENV_ID}.storage/assets/images/{word_text}{ext}"
                         break
                 
                 word_obj = {
@@ -91,8 +92,13 @@ def generate_js(input_csv, output_js, audio_dir):
                     "translation": row['translation'].strip(),
                     "image_url": image_url, 
                     "ui_blocks": ui_blocks,
-                    "phonemes": phonemes,
-                    "full_word_audio": f"{word_text}_full.mp3",
+                    "phonemes": [
+                        {
+                            **p,
+                            "sound_url": f"cloud://{ENV_ID}.storage/assets/audio/ipa/{p['sound_url']}"
+                        } for p in phonemes
+                    ],
+                    "full_word_audio": f"cloud://{ENV_ID}.storage/assets/audio/words/{word_text}_full.mp3",
                     "sort_order": i + 1
                 }
                 words_data.append(word_obj)

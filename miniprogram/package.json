@@ -1,0 +1,8 @@
+{
+  "name": "phonics-hero-miniprogram",
+  "version": "1.0.0",
+  "description": "多邻国风格自然拼读点读小程序核心",
+  "dependencies": {
+    "@babel/runtime": "^7.23.0"
+  }
+}

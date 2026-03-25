@@ -11,37 +11,39 @@ Page({
     ]
   },
 
-  onShow() {
+  onShow: function() {
     this.refreshProgress();
   },
 
-  refreshProgress() {
+  refreshProgress: function() {
     try {
-      const completedUnits = wx.getStorageSync('completed_units') || [];
-      const units = this.data.units.map((unit) => {
-        const isCompleted = completedUnits.includes(unit.id);
-        // 强制解锁：无论之前是否完成，这里始终保持 locked 为 false
-        return {
-          ...unit,
-          progress: isCompleted ? 100 : 0,
-          locked: false
-        };
+      var completedUnits = wx.getStorageSync('completed_units') || [];
+      var units = this.data.units.map(function(unit) {
+        var isCompleted = completedUnits.indexOf(unit.id) !== -1;
+        // 强制解锁
+        var newUnit = Object.assign({}, unit);
+        newUnit.progress = isCompleted ? 100 : 0;
+        newUnit.locked = false;
+        return newUnit;
       });
-      this.setData({ units });
+      this.setData({ units: units });
     } catch (e) {
       console.error('Refresh Progress Error:', e);
     }
   },
 
-  onTapUnit(e) {
-    const { id, name } = e.currentTarget.dataset;
-    const unit = this.data.units.find(u => u.id === id);
+  onTapUnit: function(e) {
+    var dataset = e.currentTarget.dataset;
+    var id = dataset.id;
+    var name = dataset.name;
+    var unit = this.data.units.find(function(u) { return u.id === id; });
+    
     if (unit && unit.locked) {
       wx.showToast({ title: '完成前面的单元来解锁', icon: 'none' });
       return;
     }
     wx.navigateTo({
-      url: `/pages/learn/learn?unitId=${id}&unitName=${name}`
+      url: '/pages/learn/learn?unitId=' + id + '&unitName=' + name
     });
   }
 });

@@ -1,7 +1,7 @@
 <!-- pages/index/index.wxml -->
 <view class="container">
   <view class="header">
-    <text class="title">学习路径</text>
+    <text class="title">小七学英语</text>
     <view class="star-box">
       <text class="star-icon">★</text>
       <text class="star-count">120</text>

@@ -13,118 +13,133 @@ Page({
     layoutSize: 'normal'
   },
 
-  onLoad(options) {
-    const { unitId, unitName } = options;
-    const unitWords = wordsData.filter(w => w.rule_hall === unitId);
-    
-    this.audioCtx = wx.createInnerAudioContext();
-    
-    // 监听播放错误
-    this.audioCtx.onError((res) => {
-      console.warn('Audio Play Error:', res);
-      if (res.errCode === 10001 || res.errMsg.includes('fail')) {
-        wx.showToast({ title: '音频文件待添加', icon: 'none', duration: 1000 });
-      }
+  onLoad: function(options) {
+    var unitId = options.unitId;
+    var unitName = options.unitName;
+    var unitWords = wordsData.filter(function(w) {
+      return w.rule_hall === unitId;
     });
     
-    const currentWord = unitWords[0] || null;
-    const layoutSize = this.calculateLayoutSize(currentWord);
+    // 初始化唯一的音频实例，微信 InnerAudioContext 自带 FileID 处理能力
+    this.audioCtx = wx.createInnerAudioContext();
+    
+    var currentWord = unitWords[0] || null;
+    var layoutSize = this.calculateLayoutSize(currentWord);
 
     this.setData({
-      unitId,
-      unitName,
+      unitId: unitId,
+      unitName: unitName,
       allWords: unitWords,
       currentIndex: 0,
-      currentWord,
-      layoutSize,
+      currentWord: currentWord,
+      layoutSize: layoutSize,
       progress: (1 / unitWords.length) * 100
     });
   },
 
-  calculateLayoutSize(word) {
+  calculateLayoutSize: function(word) {
     if (!word) return 'normal';
-    const len = word.ui_blocks.length;
+    var len = word.ui_blocks.length;
     if (len <= 5) return 'normal';
     if (len <= 7) return 'medium';
     return 'compact';
   },
 
-  onUnload() {
+  onUnload: function() {
     if (this.audioCtx) {
       this.audioCtx.destroy();
     }
   },
 
-  playSound(file, type = 'ipa') {
-    if (!file) return;
+  // 极简播放函数：完全信任微信底层
+  playSound: function(fileId) {
+    if (!fileId) return;
+    
+    const that = this;
     this.audioCtx.stop();
-    const path = type === 'ipa' ? `/assets/audio/ipa/${file}` : `/assets/audio/words/${file}`;
-    this.audioCtx.src = path;
+    
+    // 直接赋值 FileID，不再手动调用 downloadFile。
+    // 这能有效规避 encodeURIComponent 在部分平台失效的问题。
+    console.log('Playing:', fileId);
+    this.audioCtx.src = fileId;
     this.audioCtx.play();
+
+    this.audioCtx.onError((res) => {
+      console.error('Audio Play Error:', res);
+      // 如果 FileID 含有特殊音标字符报错，微信底层会给出提示
+      if (res.errCode === 10001 || res.errCode === 10004) {
+        wx.showToast({ title: '音频资源异常', icon: 'none' });
+      }
+    });
   },
 
-  onTapPhoneme(e) {
-    const { indices, sound } = e.currentTarget.dataset;
-    console.log('Tapped Phoneme, Indices:', indices);
-    this.setData({ activeIndices: indices });
-    this.playSound(sound, 'ipa');
+  onTapPhoneme: function(e) {
+    var dataset = e.currentTarget.dataset;
+    this.setData({ activeIndices: dataset.indices });
+    this.playSound(dataset.sound);
     
-    setTimeout(() => {
-      this.setData({ activeIndices: [] });
+    var that = this;
+    setTimeout(function() {
+      that.setData({ activeIndices: [] });
     }, 600);
   },
 
-  onPlayFullWord() {
+  onPlayFullWord: function() {
     if (this.data.currentWord) {
-      this.playSound(this.data.currentWord.full_word_audio, 'word');
-      // 全词播放时高亮所有积木
-      const allIdx = this.data.currentWord.ui_blocks.map((_, i) => i);
+      this.playSound(this.data.currentWord.full_word_audio);
+      var allIdx = [];
+      for (var i = 0; i < this.data.currentWord.ui_blocks.length; i++) {
+        allIdx.push(i);
+      }
       this.setData({ activeIndices: allIdx });
-      setTimeout(() => this.setData({ activeIndices: [] }), 800);
+      var that = this;
+      setTimeout(function() {
+        that.setData({ activeIndices: [] });
+      }, 1000); // 增加整词高亮时长
     }
   },
 
-  onAutoBlend() {
-    const phonemes = this.data.currentWord.phonemes;
-    phonemes.forEach((p, i) => {
-      setTimeout(() => {
-        this.setData({ activeIndices: p.block_indices });
-        this.playSound(p.sound_url, 'ipa');
-      }, i * 800);
+  onAutoBlend: function() {
+    var phonemes = this.data.currentWord.phonemes;
+    var that = this;
+    // 连读逻辑：平衡流畅度与稳定性
+    phonemes.forEach(function(p, i) {
+      setTimeout(function() {
+        that.setData({ activeIndices: p.block_indices });
+        that.playSound(p.sound_url);
+      }, i * 1000); 
     });
 
-    setTimeout(() => {
-      this.onPlayFullWord();
-    }, phonemes.length * 800);
+    setTimeout(function() {
+      that.onPlayFullWord();
+    }, phonemes.length * 1000 + 200);
   },
 
-  onNext() {
-    const nextIdx = this.data.currentIndex + 1;
+  onNext: function() {
+    var nextIdx = this.data.currentIndex + 1;
     if (nextIdx < this.data.allWords.length) {
       this.updateWord(nextIdx);
     } else {
-      const completedUnits = wx.getStorageSync('completed_units') || [];
-      if (!completedUnits.includes(this.data.unitId)) {
-        completedUnits.push(this.data.unitId);
-        wx.setStorageSync('completed_units', completedUnits);
-      }
+      var that = this;
       wx.showModal({
         title: '太棒了！',
         content: '你已完成本单元的所有单词！',
         showCancel: false,
-        success: () => this.onBack()
+        success: function() {
+          that.onBack();
+        }
       });
     }
   },
 
-  onPrev() {
+  onPrev: function() {
     if (this.data.currentIndex > 0) {
       this.updateWord(this.data.currentIndex - 1);
     }
   },
 
-  updateWord(index) {
-    const nextWord = this.data.allWords[index];
+  updateWord: function(index) {
+    var nextWord = this.data.allWords[index];
     this.setData({
       currentIndex: index,
       currentWord: nextWord,
@@ -134,7 +149,7 @@ Page({
     });
   },
 
-  onBack() {
+  onBack: function() {
     wx.navigateBack();
   }
 });
