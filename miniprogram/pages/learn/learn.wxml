@@ -1,0 +1,56 @@
+<!-- pages/learn/learn.wxml -->
+<wxs src="../../utils/utils.wxs" module="utils" />
+
+<view class="container">
+  <view class="header">
+    <view class="back-btn" bindtap="onBack">✕</view>
+    <view class="progress-bg">
+      <view class="progress-fill" style="width: {{progress}}%"></view>
+    </view>
+    <view class="unit-title">{{unitName}}</view>
+  </view>
+
+  <view class="main-card">
+    <view class="image-box">
+      <view class="speaker-btn" bindtap="onPlayFullWord">🔊</view>
+      <image wx:if="{{currentWord.image_url}}" src="{{currentWord.image_url}}" mode="aspectFit" class="word-image"></image>
+      <text wx:else class="placeholder-emoji">📖</text>
+    </view>
+
+    <!-- 单词积木：使用 utils.includes 判断高亮 -->
+    <view class="blocks-row {{layoutSize}}">
+      <view 
+        wx:for="{{currentWord.ui_blocks}}" 
+        wx:key="index"
+        wx:for-index="idx"
+        class="phonics-block {{utils.includes(activeIndices, idx) ? 'active' : ''}}"
+      >
+        <text class="letter">{{item}}</text>
+      </view>
+    </view>
+
+    <!-- 音标气泡 -->
+    <view class="phonetic-row {{layoutSize}}">
+      <view 
+        wx:for="{{currentWord.phonemes}}" 
+        wx:key="index"
+        class="phonetic-bubble"
+        bindtap="onTapPhoneme"
+        data-indices="{{item.block_indices}}"
+        data-sound="{{item.sound_url}}"
+      >
+        <text class="p-text">{{item.phonetic}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="footer">
+    <view class="translation">“ {{currentWord.translation}} ”</view>
+    
+    <view class="nav-btn-group">
+      <button class="nav-btn prev-btn" bindtap="onPrev" disabled="{{currentIndex === 0}}">上一个</button>
+      <button class="action-btn blend-btn" bindtap="onAutoBlend">✨ 魔法连读</button>
+      <button class="nav-btn next-btn" bindtap="onNext">继续</button>
+    </view>
+  </view>
+</view>

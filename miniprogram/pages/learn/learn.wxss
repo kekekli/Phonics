@@ -1,0 +1,178 @@
+/* pages/learn/learn.wxss */
+.container {
+  padding: 40rpx;
+  background-color: #fff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding-top: 60rpx;
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+  margin-bottom: 20rpx;
+  flex-shrink: 0;
+}
+
+.back-btn { font-size: 40rpx; color: #AFAFAF; padding: 10rpx; }
+.progress-bg { flex: 1; height: 24rpx; background: #E5E5E5; border-radius: 20rpx; overflow: hidden; }
+.progress-fill { height: 100%; background: var(--duo-green); border-radius: 20rpx; transition: width 0.3s ease; }
+.unit-title { font-size: 24rpx; font-weight: 800; color: var(--duo-yellow); min-width: 100rpx; text-align: right; }
+
+.main-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+}
+
+.image-box {
+  width: 600rpx;
+  height: 360rpx;
+  background: #F7F7F7;
+  border-radius: 40rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40rpx;
+  border: 4rpx solid #E5E5E5;
+  position: relative;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.speaker-btn {
+  position: absolute;
+  top: -20rpx;
+  right: -20rpx;
+  width: 80rpx;
+  height: 80rpx;
+  background: white;
+  border: 4rpx solid #E5E5E5;
+  border-bottom-width: 8rpx;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32rpx;
+  box-shadow: 0 4rpx 10rpx rgba(0,0,0,0.05);
+}
+.speaker-btn:active { transform: translateY(4rpx); border-bottom-width: 4rpx; }
+
+.placeholder-emoji { font-size: 140rpx; }
+
+.word-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 40rpx;
+}
+
+/* 积木布局 */
+.blocks-row {
+  display: flex;
+  gap: 16rpx;
+  margin-bottom: 40rpx;
+  flex-wrap: nowrap;
+  justify-content: center;
+}
+.blocks-row.medium { gap: 10rpx; }
+.blocks-row.compact { gap: 6rpx; }
+
+.phonics-block {
+  min-width: 100rpx;
+  height: 130rpx;
+  background: white;
+  border: 4rpx solid #E5E5E5;
+  border-bottom: 10rpx solid #E5E5E5;
+  border-radius: 24rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.1s;
+}
+.medium .phonics-block { min-width: 80rpx; height: 110rpx; }
+.compact .phonics-block { min-width: 65rpx; height: 100rpx; border-bottom-width: 6rpx; }
+
+.letter { font-size: 64rpx; font-weight: 900; color: var(--duo-text); }
+.medium .letter { font-size: 48rpx; }
+.compact .letter { font-size: 38rpx; }
+
+/* 高亮态强制背景色 */
+.phonics-block.active {
+  background-color: #FFF4D1 !important;
+  border-color: var(--duo-yellow) !important;
+  transform: translateY(6rpx);
+  border-bottom-width: 4rpx !important;
+  color: var(--duo-yellow-dark) !important;
+}
+
+.phonetic-row {
+  display: flex;
+  gap: 20rpx;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.phonetic-bubble {
+  padding: 16rpx 36rpx;
+  background: white;
+  border: 4rpx solid #E5E5E5;
+  border-bottom-width: 6rpx;
+  border-radius: 30rpx;
+  transition: all 0.1s;
+}
+.medium .phonetic-bubble { padding: 12rpx 28rpx; }
+.compact .phonetic-bubble { padding: 8rpx 20rpx; }
+
+.p-text { font-size: 36rpx; font-weight: 800; color: var(--duo-blue); }
+.medium .p-text { font-size: 30rpx; }
+.compact .p-text { font-size: 26rpx; }
+
+.phonetic-bubble:active { transform: translateY(4rpx); border-bottom-width: 2rpx; }
+
+/* 底部导航 */
+.footer { flex-shrink: 0; padding-bottom: 40rpx; }
+.translation { text-align: center; font-size: 40rpx; font-weight: 900; color: var(--duo-gray); margin-bottom: 30rpx; }
+
+.nav-btn-group {
+  display: flex;
+  gap: 15rpx;
+  align-items: center;
+}
+
+.nav-btn {
+  flex: 1;
+  height: 90rpx;
+  border-radius: 24rpx;
+  font-size: 28rpx;
+  font-weight: 900;
+  background: white;
+  color: var(--duo-gray);
+  border: 4rpx solid #E5E5E5;
+  border-bottom-width: 8rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.nav-btn:active:not([disabled]) { transform: translateY(4rpx); border-bottom-width: 4rpx; }
+.nav-btn[disabled] { opacity: 0.5; border-bottom-width: 4rpx; }
+
+.action-btn {
+  flex: 2; /* 魔法连读按钮宽一些 */
+  height: 100rpx;
+  border-radius: 30rpx;
+  font-size: 32rpx;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blend-btn { background: var(--duo-blue); color: white; border-bottom: 10rpx solid var(--duo-blue-dark); }
+.blend-btn:active { transform: translateY(6rpx); border-bottom-width: 4rpx; }
+
+.next-btn { background: var(--duo-green); color: white; border-bottom-color: var(--duo-green-dark); }

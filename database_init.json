@@ -1,0 +1,188 @@
+[
+  {
+    "rule_hall": "Hall 1: Basic Sounds (CVC)",
+    "word_id": "cat_001",
+    "word_text": "cat",
+    "translation": "猫",
+    "image_url": "cloud://env-id.storage/images/cat.png",
+    "ui_blocks": ["c", "a", "t"],
+    "phonemes": [
+      {
+        "phonetic": "/k/",
+        "sound_url": "k_isolation.mp3",
+        "block_indices": [0],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/æ/",
+        "sound_url": "æ_isolation.mp3",
+        "block_indices": [1],
+        "type": "vowel"
+      },
+      {
+        "phonetic": "/t/",
+        "sound_url": "t_isolation.mp3",
+        "block_indices": [2],
+        "type": "consonant"
+      }
+    ],
+    "full_word_audio": "cat_full.mp3",
+    "is_locked": false,
+    "sort_order": 1
+  },
+  {
+    "rule_hall": "Hall 1: Basic Sounds (CVC)",
+    "word_id": "pig_001",
+    "word_text": "pig",
+    "translation": "猪",
+    "image_url": "cloud://env-id.storage/images/pig.png",
+    "ui_blocks": ["p", "i", "g"],
+    "phonemes": [
+      {
+        "phonetic": "/p/",
+        "sound_url": "p_isolation.mp3",
+        "block_indices": [0],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/ɪ/",
+        "sound_url": "ɪ_isolation.mp3",
+        "block_indices": [1],
+        "type": "vowel"
+      },
+      {
+        "phonetic": "/g/",
+        "sound_url": "g_isolation.mp3",
+        "block_indices": [2],
+        "type": "consonant"
+      }
+    ],
+    "full_word_audio": "pig_full.mp3",
+    "is_locked": false,
+    "sort_order": 2
+  },
+  {
+    "rule_hall": "Hall 3: Magic E",
+    "word_id": "bike_001",
+    "word_text": "bike",
+    "translation": "自行车",
+    "image_url": "cloud://env-id.storage/images/bike.png",
+    "ui_blocks": ["b", "i", "k", "e"],
+    "phonemes": [
+      {
+        "phonetic": "/b/",
+        "sound_url": "b_isolation.mp3",
+        "block_indices": [0],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/aɪ/",
+        "sound_url": "aɪ_isolation.mp3",
+        "block_indices": [1, 3],
+        "type": "magic_vowel"
+      },
+      {
+        "phonetic": "/k/",
+        "sound_url": "k_isolation.mp3",
+        "block_indices": [2],
+        "type": "consonant"
+      }
+    ],
+    "full_word_audio": "bike_full.mp3",
+    "is_locked": false,
+    "sort_order": 101
+  },
+  {
+    "rule_hall": "Hall 3: Magic E",
+    "word_id": "cake_001",
+    "word_text": "cake",
+    "translation": "蛋糕",
+    "image_url": "cloud://env-id.storage/images/cake.png",
+    "ui_blocks": ["c", "a", "k", "e"],
+    "phonemes": [
+      {
+        "phonetic": "/k/",
+        "sound_url": "k_isolation.mp3",
+        "block_indices": [0],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/eɪ/",
+        "sound_url": "eɪ_isolation.mp3",
+        "block_indices": [1, 3],
+        "type": "magic_vowel"
+      },
+      {
+        "phonetic": "/k/",
+        "sound_url": "k_isolation.mp3",
+        "block_indices": [2],
+        "type": "consonant"
+      }
+    ],
+    "full_word_audio": "cake_full.mp3",
+    "is_locked": false,
+    "sort_order": 102
+  },
+  {
+    "rule_hall": "Hall 4: Vowel Teams",
+    "word_id": "boat_001",
+    "word_text": "boat",
+    "translation": "小船",
+    "image_url": "cloud://env-id.storage/images/boat.png",
+    "ui_blocks": ["b", "oa", "t"],
+    "phonemes": [
+      {
+        "phonetic": "/b/",
+        "sound_url": "b_isolation.mp3",
+        "block_indices": [0],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/əʊ/",
+        "sound_url": "əʊ_isolation.mp3",
+        "block_indices": [1],
+        "type": "vowel_team"
+      },
+      {
+        "phonetic": "/t/",
+        "sound_url": "t_isolation.mp3",
+        "block_indices": [2],
+        "type": "consonant"
+      }
+    ],
+    "full_word_audio": "boat_full.mp3",
+    "is_locked": false,
+    "sort_order": 201
+  },
+  {
+    "rule_hall": "Hall 4: Vowel Teams",
+    "word_id": "tree_001",
+    "word_text": "tree",
+    "translation": "树",
+    "image_url": "cloud://env-id.storage/images/tree.png",
+    "ui_blocks": ["t", "r", "ee"],
+    "phonemes": [
+      {
+        "phonetic": "/t/",
+        "sound_url": "t_isolation.mp3",
+        "block_indices": [0],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/r/",
+        "sound_url": "r_isolation.mp3",
+        "block_indices": [1],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/iː/",
+        "sound_url": "iː_isolation.mp3",
+        "block_indices": [2],
+        "type": "vowel_team"
+      }
+    ],
+    "full_word_audio": "tree_full.mp3",
+    "is_locked": false,
+    "sort_order": 202
+  }
+]

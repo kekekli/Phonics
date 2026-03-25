@@ -1,0 +1,30 @@
+<!-- pages/index/index.wxml -->
+<view class="container">
+  <view class="header">
+    <text class="title">学习路径</text>
+    <view class="star-box">
+      <text class="star-icon">★</text>
+      <text class="star-count">120</text>
+    </view>
+  </view>
+
+  <scroll-view class="scroll-path" scroll-y>
+    <view class="path-container">
+      <block wx:for="{{units}}" wx:key="id">
+        <view class="unit-node {{item.locked ? 'locked' : ''}} {{item.id}}" bindtap="onTapUnit" data-id="{{item.id}}" data-name="{{item.name}}">
+          <view class="unit-card">
+            <view class="unit-icon">{{item.icon}}</view>
+            <view class="unit-info">
+              <text class="unit-label">UNIT {{index + 1}}</text>
+              <text class="unit-name">{{item.name}}</text>
+              <view class="progress-mini" wx:if="{{!item.locked}}">
+                <view class="progress-fill" style="width: {{item.progress}}%"></view>
+              </view>
+            </view>
+            <view class="lock-icon" wx:if="{{item.locked}}">🔒</view>
+          </view>
+        </view>
+      </block>
+    </view>
+  </scroll-view>
+</view>

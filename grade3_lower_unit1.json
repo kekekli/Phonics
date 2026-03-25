@@ -1,0 +1,188 @@
+[
+  {
+    "rule_hall": "Hall 1: Basic Sounds (CVC)",
+    "word_id": "man_001",
+    "word_text": "man",
+    "translation": "男人",
+    "image_url": "cloud://env-id.storage/images/man.png",
+    "ui_blocks": ["m", "a", "n"],
+    "phonemes": [
+      {
+        "phonetic": "/m/",
+        "sound_url": "m_isolation.mp3",
+        "block_indices": [0],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/æ/",
+        "sound_url": "æ_isolation.mp3",
+        "block_indices": [1],
+        "type": "vowel"
+      },
+      {
+        "phonetic": "/n/",
+        "sound_url": "n_isolation.mp3",
+        "block_indices": [2],
+        "type": "consonant"
+      }
+    ],
+    "full_word_audio": "man_full.mp3",
+    "is_locked": false,
+    "sort_order": 1001
+  },
+  {
+    "rule_hall": "Hall 2: Consonants Blends & Digraphs",
+    "word_id": "from_001",
+    "word_text": "from",
+    "translation": "来自",
+    "image_url": "cloud://env-id.storage/images/from.png",
+    "ui_blocks": ["f", "r", "o", "m"],
+    "phonemes": [
+      {
+        "phonetic": "/f/",
+        "sound_url": "f_isolation.mp3",
+        "block_indices": [0],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/r/",
+        "sound_url": "r_isolation.mp3",
+        "block_indices": [1],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/ɒ/",
+        "sound_url": "ɒ_isolation.mp3",
+        "block_indices": [2],
+        "type": "vowel"
+      },
+      {
+        "phonetic": "/m/",
+        "sound_url": "m_isolation.mp3",
+        "block_indices": [3],
+        "type": "consonant"
+      }
+    ],
+    "full_word_audio": "from_full.mp3",
+    "is_locked": false,
+    "sort_order": 1002
+  },
+  {
+    "rule_hall": "Hall 2: Consonants Blends & Digraphs",
+    "word_id": "she_001",
+    "word_text": "she",
+    "translation": "她",
+    "image_url": "cloud://env-id.storage/images/she.png",
+    "ui_blocks": ["sh", "e"],
+    "phonemes": [
+      {
+        "phonetic": "/ʃ/",
+        "sound_url": "ʃ_isolation.mp3",
+        "block_indices": [0],
+        "type": "digraph"
+      },
+      {
+        "phonetic": "/iː/",
+        "sound_url": "iː_isolation.mp3",
+        "block_indices": [1],
+        "type": "vowel"
+      }
+    ],
+    "full_word_audio": "she_full.mp3",
+    "is_locked": false,
+    "sort_order": 1003
+  },
+  {
+    "rule_hall": "Hall 4: Vowel Teams",
+    "word_id": "boy_001",
+    "word_text": "boy",
+    "translation": "男孩",
+    "image_url": "cloud://env-id.storage/images/boy.png",
+    "ui_blocks": ["b", "oy"],
+    "phonemes": [
+      {
+        "phonetic": "/b/",
+        "sound_url": "b_isolation.mp3",
+        "block_indices": [0],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/ɔɪ/",
+        "sound_url": "ɔɪ_isolation.mp3",
+        "block_indices": [1],
+        "type": "vowel_team"
+      }
+    ],
+    "full_word_audio": "boy_full.mp3",
+    "is_locked": false,
+    "sort_order": 1004
+  },
+  {
+    "rule_hall": "Hall 5: Bossy R",
+    "word_id": "girl_001",
+    "word_text": "girl",
+    "translation": "女孩",
+    "image_url": "cloud://env-id.storage/images/girl.png",
+    "ui_blocks": ["g", "ir", "l"],
+    "phonemes": [
+      {
+        "phonetic": "/g/",
+        "sound_url": "g_isolation.mp3",
+        "block_indices": [0],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/ɜː/",
+        "sound_url": "ɜː_isolation.mp3",
+        "block_indices": [1],
+        "type": "bossy_r"
+      },
+      {
+        "phonetic": "/l/",
+        "sound_url": "l_isolation.mp3",
+        "block_indices": [2],
+        "type": "consonant"
+      }
+    ],
+    "full_word_audio": "girl_full.mp3",
+    "is_locked": false,
+    "sort_order": 1005
+  },
+  {
+    "rule_hall": "Hall 7: Advanced",
+    "word_id": "teacher_001",
+    "word_text": "teacher",
+    "translation": "教师",
+    "image_url": "cloud://env-id.storage/images/teacher.png",
+    "ui_blocks": ["t", "ea", "ch", "er"],
+    "phonemes": [
+      {
+        "phonetic": "/t/",
+        "sound_url": "t_isolation.mp3",
+        "block_indices": [0],
+        "type": "consonant"
+      },
+      {
+        "phonetic": "/iː/",
+        "sound_url": "iː_isolation.mp3",
+        "block_indices": [1],
+        "type": "vowel_team"
+      },
+      {
+        "phonetic": "/tʃ/",
+        "sound_url": "tʃ_isolation.mp3",
+        "block_indices": [2],
+        "type": "digraph"
+      },
+      {
+        "phonetic": "/ə/",
+        "sound_url": "ə_isolation.mp3",
+        "block_indices": [3],
+        "type": "bossy_r"
+      }
+    ],
+    "full_word_audio": "teacher_full.mp3",
+    "is_locked": false,
+    "sort_order": 1006
+  }
+]

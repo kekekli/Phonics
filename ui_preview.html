@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phonics Learning Path</title>
+    <style>
+        :root {
+            --duo-green: #58CC02;
+            --duo-green-dark: #46A302;
+            --duo-blue: #1CB0F6;
+            --duo-blue-dark: #1899D6;
+            --duo-yellow: #FFC800;
+            --duo-gray: #AFAFAF;
+            --duo-gray-light: #E5E5E5;
+            --duo-text: #4B4B4B;
+            --bg-color: #FFFFFF;
+        }
+
+        body {
+            font-family: "Rounded Mplus 1c", "PingFang SC", sans-serif;
+            background-color: #E0E0E0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: var(--duo-text);
+        }
+
+        .phone-container {
+            width: 375px;
+            height: 667px;
+            background-color: var(--bg-color);
+            border-radius: 40px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+            box-sizing: border-box;
+        }
+
+        /* 顶部状态栏 */
+        .top-nav {
+            height: 60px;
+            background: #FFFFFF;
+            border-bottom: 2px solid var(--duo-gray-light);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+            flex-shrink: 0;
+            z-index: 10;
+        }
+        .nav-title { font-weight: 900; font-size: 18px; color: var(--duo-gray); }
+        .star-box { font-weight: 900; color: var(--duo-yellow); display: flex; align-items: center; gap: 5px; }
+
+        /* 滚动内容区 */
+        .scroll-content {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: #F7F7F7;
+        }
+
+        /* 单元关卡点 */
+        .unit-node {
+            width: 100%;
+            max-width: 300px;
+            background: white;
+            border: 2px solid var(--duo-gray-light);
+            border-bottom-width: 6px;
+            border-radius: 24px;
+            margin-bottom: 25px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            cursor: pointer;
+            transition: all 0.1s;
+            position: relative;
+        }
+        .unit-node:active {
+            transform: translateY(4px);
+            border-bottom-width: 2px;
+            margin-bottom: 29px;
+        }
+
+        .unit-icon {
+            width: 70px;
+            height: 70px;
+            background: #E7F5FF;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 36px;
+        }
+
+        .unit-info { flex: 1; }
+        .unit-label { font-size: 13px; font-weight: 800; color: var(--duo-gray); margin-bottom: 4px; text-transform: uppercase; }
+        .unit-name { font-size: 18px; font-weight: 900; color: var(--duo-text); }
+
+        .progress-mini {
+            width: 100%;
+            height: 8px;
+            background: #EEE;
+            border-radius: 4px;
+            margin-top: 10px;
+            overflow: hidden;
+        }
+        .progress-mini-fill { height: 100%; background: var(--duo-green); border-radius: 4px; }
+
+        /* 颜色变体 */
+        .unit-node.u1 .unit-icon { background: #E8F5E9; }
+        .unit-node.u1 .unit-label { color: #4CAF50; }
+        .unit-node.u2 .unit-icon { background: #E3F2FD; }
+        .unit-node.u2 .unit-label { color: #2196F3; }
+        .unit-node.u3 .unit-icon { background: #F3E5F5; }
+        .unit-node.u3 .unit-label { color: #9C27B0; }
+        .unit-node.u4 .unit-icon { background: #FFF3E0; }
+        .unit-node.u4 .unit-label { color: #FF9800; }
+        .unit-node.u5 .unit-icon { background: #FFEBEE; }
+        .unit-node.u5 .unit-label { color: #F44336; }
+        .unit-node.u6 .unit-icon { background: #E0F7FA; }
+        .unit-node.u6 .unit-label { color: #00BCD4; }
+
+        /* 锁定状态 */
+        .unit-node.locked { opacity: 0.6; filter: grayscale(0.5); cursor: not-allowed; }
+        .lock-icon { position: absolute; top: 10px; right: 15px; font-size: 16px; color: var(--duo-gray); }
+
+        /* 隐藏点读页，初始只显示选择页 */
+        #selectionPage { display: flex; flex-direction: column; height: 100%; width: 100%; }
+        #detailPage { display: none; flex-direction: column; height: 100%; width: 100%; padding: 20px; box-sizing: border-box;}
+
+        /* 点读页样式 (复用之前的逻辑) */
+        .word-card-main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .duo-img-box { width: 140px; height: 140px; background: #F7F7F7; border-radius: 25px; border: 2px solid #EEE; display: flex; justify-content: center; align-items: center; font-size: 80px; margin-bottom: 20px; }
+        .blocks-row { display: flex; gap: 8px; margin-bottom: 25px; justify-content: center; width: 100%; }
+        .p-block { min-width: 55px; height: 75px; background: white; border: 2px solid #E5E5E5; border-bottom: 5px solid #E5E5E5; border-radius: 15px; display: flex; justify-content: center; align-items: center; font-size: 32px; font-weight: 900; transition: all 0.1s; }
+        .p-block.active { background: #FFF4D1; border-color: var(--duo-yellow); transform: translateY(3px); border-bottom-width: 2px; }
+        .phonetic-row { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; justify-content: center; }
+        .p-bubble { padding: 8px 16px; background: white; border: 2px solid #E5E5E5; border-bottom: 3px solid #E5E5E5; border-radius: 15px; font-size: 17px; font-weight: 800; color: var(--duo-blue); cursor: pointer; }
+        .footer { flex-shrink: 0; padding-bottom: 10px; }
+        .action-btn { width: 100%; height: 50px; background: var(--duo-blue); border: none; border-bottom: 5px solid var(--duo-blue-dark); border-radius: 15px; color: white; font-weight: 900; margin-bottom: 10px; cursor: pointer; }
+        .next-btn { background: var(--duo-green); border-bottom-color: var(--duo-green-dark); }
+        .back-btn { font-size: 24px; color: var(--duo-gray); cursor: pointer; padding: 10px 0; }
+    </style>
+</head>
+<body>
+
+<div class="phone-container">
+    <!-- 选择页 -->
+    <div id="selectionPage">
+        <div class="top-nav">
+            <div class="nav-title">学习路径</div>
+            <div class="star-box">★ <span id="starTotal">240</span></div>
+        </div>
+        <div class="scroll-content">
+            <div class="unit-node u1" onclick="startUnit(1)">
+                <div class="unit-icon">👋</div>
+                <div class="unit-info">
+                    <div class="unit-label">Unit 1</div>
+                    <div class="unit-name">你好，新朋友</div>
+                    <div class="progress-mini"><div class="progress-mini-fill" style="width: 100%"></div></div>
+                </div>
+            </div>
+            <div class="unit-node u2" onclick="startUnit(2)">
+                <div class="unit-icon">💪</div>
+                <div class="unit-info">
+                    <div class="unit-label">Unit 2</div>
+                    <div class="unit-name">我的身体</div>
+                    <div class="progress-mini"><div class="progress-mini-fill" style="width: 60%"></div></div>
+                </div>
+            </div>
+            <div class="unit-node u3" onclick="startUnit(3)">
+                <div class="unit-icon">🏫</div>
+                <div class="unit-info">
+                    <div class="unit-label">Unit 3</div>
+                    <div class="unit-name">快乐校园</div>
+                    <div class="progress-mini"><div class="progress-mini-fill" style="width: 20%"></div></div>
+                </div>
+            </div>
+            <div class="unit-node u4 locked">
+                <div class="unit-icon">🍎</div>
+                <div class="lock-icon">🔒</div>
+                <div class="unit-info">
+                    <div class="unit-label">Unit 4</div>
+                    <div class="unit-name">美味食物</div>
+                    <div class="progress-mini"><div class="progress-mini-fill" style="width: 0%"></div></div>
+                </div>
+            </div>
+            <div class="unit-node u5 locked">
+                <div class="unit-icon">🧸</div>
+                <div class="lock-icon">🔒</div>
+                <div class="unit-info">
+                    <div class="unit-label">Unit 5</div>
+                    <div class="unit-name">我的玩具</div>
+                </div>
+            </div>
+            <div class="unit-node u6 locked">
+                <div class="unit-icon">🔢</div>
+                <div class="lock-icon">🔒</div>
+                <div class="unit-info">
+                    <div class="unit-label">Unit 6</div>
+                    <div class="unit-name">数字大作战</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 详情点读页 -->
+    <div id="detailPage">
+        <div class="back-btn" onclick="goHome()">✕</div>
+        <div class="word-card-main">
+            <div class="duo-img-box" id="imgBox">🚲</div>
+            <div class="blocks-row" id="blocks"></div>
+            <div class="phonetic-row" id="phonemes"></div>
+        </div>
+        <div class="footer">
+            <div style="text-align:center; font-weight:900; color:#AAA; margin-bottom:15px;" id="transText">“ 自行车 ”</div>
+            <button class="action-btn" onclick="autoBlend()">🔊 魔法连读</button>
+            <button class="action-btn next-btn" onclick="nextWord()">继续</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    const words = [
+        { word: "bike", trans: "自行车", emoji: "🚲", blocks: ["b", "i", "k", "e"], phonemes: [{ p: "/b/", ids: [0] }, { p: "/aɪ/", ids: [1, 3] }, { p: "/k/", ids: [2] }] },
+        { word: "cat", trans: "猫", emoji: "🐱", blocks: ["c", "a", "t"], phonemes: [{ p: "/k/", ids: [0] }, { p: "/æ/", ids: [1] }, { p: "/t/", ids: [2] }] }
+    ];
+    let curIdx = 0;
+
+    function startUnit(unit) {
+        document.getElementById('selectionPage').style.display = 'none';
+        document.getElementById('detailPage').style.display = 'flex';
+        render();
+    }
+
+    function goHome() {
+        document.getElementById('selectionPage').style.display = 'flex';
+        document.getElementById('detailPage').style.display = 'none';
+    }
+
+    function render() {
+        const data = words[curIdx];
+        document.getElementById('imgBox').innerText = data.emoji;
+        document.getElementById('transText').innerText = `“ ${data.trans} ”`;
+        
+        const bCont = document.getElementById('blocks');
+        bCont.innerHTML = '';
+        data.blocks.forEach(char => {
+            const el = document.createElement('div');
+            el.className = 'p-block';
+            el.innerHTML = `<span>${char}</span>`;
+            bCont.appendChild(el);
+        });
+
+        const pCont = document.getElementById('phonemes');
+        pCont.innerHTML = '';
+        data.phonemes.forEach(p => {
+            const el = document.createElement('div');
+            el.className = 'p-bubble';
+            el.innerText = p.p;
+            el.onclick = () => highlight(p.ids);
+            pCont.appendChild(el);
+        });
+    }
+
+    function highlight(ids) {
+        const bs = document.querySelectorAll('.p-block');
+        bs.forEach(b => b.classList.remove('active'));
+        ids.forEach(id => bs[id].classList.add('active'));
+        setTimeout(() => bs.forEach(b => b.classList.remove('active')), 500);
+    }
+
+    function autoBlend() {
+        const data = words[curIdx];
+        data.phonemes.forEach((p, i) => setTimeout(() => highlight(p.ids), i * 600));
+    }
+
+    function nextWord() {
+        curIdx = (curIdx + 1) % words.length;
+        render();
+    }
+</script>
+
+</body>
+</html>
