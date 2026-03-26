@@ -1,6 +1,7 @@
 // pages/index/index.js
 Page({
   data: {
+    starCount: 0,
     units: [
       { id: 'Unit 1', name: '你好，新朋友', icon: '👋', progress: 0, locked: false },
       { id: 'Unit 2', name: '我的身体', icon: '💪', progress: 0, locked: false },
@@ -18,15 +19,18 @@ Page({
   refreshProgress: function() {
     try {
       var completedUnits = wx.getStorageSync('completed_units') || [];
-      var units = this.data.units.map(function(unit) {
+      var units = this.data.units.map(function(unit, index, arr) {
         var isCompleted = completedUnits.indexOf(unit.id) !== -1;
-        // 强制解锁
         var newUnit = Object.assign({}, unit);
         newUnit.progress = isCompleted ? 100 : 0;
+        
+        // 保持强行解锁（按要求：为了方便测试体验，所有关卡保持默认开启）
         newUnit.locked = false;
         return newUnit;
       });
-      this.setData({ units: units });
+      // 重新计算星星总数：每个完成的单元给 20 颗星
+      var starCount = completedUnits.length * 20;
+      this.setData({ units: units, starCount: starCount });
     } catch (e) {
       console.error('Refresh Progress Error:', e);
     }

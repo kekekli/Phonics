@@ -50,7 +50,7 @@
     <view class="nav-btn-group">
       <button class="nav-btn prev-btn" bindtap="onPrev" disabled="{{currentIndex === 0}}">上一个</button>
       <button class="action-btn blend-btn" bindtap="onAutoBlend">✨ 魔法连读</button>
-      <button class="nav-btn next-btn" bindtap="onNext">继续</button>
+      <button class="nav-btn next-btn" bindtap="onNext">{{currentIndex === totalWords - 1 ? '完成单元' : '继续'}}</button>
     </view>
   </view>
 </view>

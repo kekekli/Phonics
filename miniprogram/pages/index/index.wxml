@@ -2,9 +2,9 @@
 <view class="container">
   <view class="header">
     <text class="title">小七学英语</text>
-    <view class="star-box">
+    <view class="star-box" style="position: relative; left: -297rpx; top: 0rpx">
       <text class="star-icon">★</text>
-      <text class="star-count">120</text>
+      <text class="star-count">{{starCount}}</text>
     </view>
   </view>
 
